@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\bootdey-api.props" />
+</Project>
